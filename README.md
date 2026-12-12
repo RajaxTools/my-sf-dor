@@ -11,10 +11,6 @@ wget https://raw.githubusercontent.com/RajaxTools/my-sf-dor/main/sf.py
 ```
 pip install requests
 ```
-# RUN BUAT HAPUS FILE SF
-```
-rm sf.py
-```
 ```
 python sf.py
 ```
